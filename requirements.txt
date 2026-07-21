@@ -1,0 +1,17 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+jupyter
+notebook
+openpyxl
+joblib 
+xgboost
+lightgbm
+catboost
+shap
+imbalanced-learn
+plotly
+pyarrow
+dotenv

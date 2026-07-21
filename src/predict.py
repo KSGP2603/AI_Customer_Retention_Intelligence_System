@@ -10,7 +10,6 @@ def load_model_files(models_path):
     feature_columns = joblib.load(os.path.join(models_path, "feature_columns.pkl"))
     return best_model, scaler, feature_columns
 
-
 def prepare_input(input_data, feature_columns):
     input_df = pd.DataFrame([input_data])
 
