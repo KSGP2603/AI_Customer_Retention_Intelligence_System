@@ -1,10 +1,9 @@
 import os
-import joblib
+import joblib # type: ignore
 import numpy as np
-import pandas as pd
-from sklearn.model_selection import train_test_split
-from sklearn.preprocessing import LabelEncoder
-
+import pandas as pd # type: ignore
+from sklearn.model_selection import train_test_split # type: ignore
+from sklearn.preprocessing import LabelEncoder # type: ignore
 
 def detect_target_column(df):
     possible_targets = [
@@ -105,7 +104,7 @@ def preprocess_data(input_path, processed_path, models_path):
 #     preprocess_data(input_path, processed_path, models_path)
 
 if __name__ == "__main__":
-    from dotenv import load_dotenv
+    from dotenv import load_dotenv # type: ignore
     load_dotenv()
 
     base_path = os.getenv("PROJECT_BASE_PATH", ".")

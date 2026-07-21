@@ -1,5 +1,5 @@
 import os
-import pandas as pd
+import pandas as pd # type: ignore
 import numpy as np
 
 
@@ -63,7 +63,7 @@ def feature_engineering(input_path, output_path):
 #     feature_engineering(input_path, output_path)
 
 if __name__ == "__main__":
-    from dotenv import load_dotenv
+    from dotenv import load_dotenv # type: ignore
     load_dotenv()
 
     base_path = os.getenv("PROJECT_BASE_PATH", ".")

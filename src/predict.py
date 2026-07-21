@@ -1,6 +1,6 @@
 import os
-import joblib
-import pandas as pd
+import joblib # type: ignore
+import pandas as pd # type: ignore
 import numpy as np
 
 
@@ -96,7 +96,7 @@ def predict_customer_churn(input_data, models_path):
 #         print(f"{key}: {value}")
 
 if __name__ == "__main__":
-    from dotenv import load_dotenv
+    from dotenv import load_dotenv # type: ignore
     load_dotenv()
 
     base_path = os.getenv("PROJECT_BASE_PATH", ".")

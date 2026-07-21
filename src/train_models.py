@@ -1,17 +1,17 @@
 import os
-import joblib
-import pandas as pd
+import joblib # type: ignore
+import pandas as pd # type: ignore
 
-from sklearn.model_selection import train_test_split
-from sklearn.preprocessing import StandardScaler
-from sklearn.metrics import accuracy_score
+from sklearn.model_selection import train_test_split # type: ignore
+from sklearn.preprocessing import StandardScaler # type: ignore
+from sklearn.metrics import accuracy_score # type: ignore
 
-from sklearn.linear_model import LogisticRegression
-from sklearn.ensemble import RandomForestClassifier
+from sklearn.linear_model import LogisticRegression # type: ignore
+from sklearn.ensemble import RandomForestClassifier # type: ignore
 
-from xgboost import XGBClassifier
-from lightgbm import LGBMClassifier
-from catboost import CatBoostClassifier
+from xgboost import XGBClassifier # type: ignore
+from lightgbm import LGBMClassifier # type: ignore
+from catboost import CatBoostClassifier # type: ignore
 
 
 def detect_target_column(df):
@@ -115,7 +115,7 @@ def train_models(input_path, models_path, reports_path):
 #     train_models(input_path, models_path, reports_path)
 
 if __name__ == "__main__":
-    from dotenv import load_dotenv
+    from dotenv import load_dotenv # type: ignore
     load_dotenv()
 
     base_path = os.getenv("PROJECT_BASE_PATH", ".")
@@ -127,4 +127,4 @@ if __name__ == "__main__":
     print("Input path:", input_path)
     print("File exists:", os.path.exists(input_path))
 
-    train_models(input_path, models_path, reports_path)
+    train_models(input_path, models_path, reports_path) 

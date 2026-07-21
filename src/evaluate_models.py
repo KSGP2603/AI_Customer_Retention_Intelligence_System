@@ -1,12 +1,12 @@
 import os
-import joblib
-import pandas as pd
-import numpy as np
-import matplotlib.pyplot as plt
-import seaborn as sns
+import joblib # type: ignore
+import pandas as pd # type: ignore
+import numpy as np 
+import matplotlib.pyplot as plt # type: ignore
+import seaborn as sns # type: ignore
 
-from sklearn.model_selection import train_test_split
-from sklearn.metrics import (
+from sklearn.model_selection import train_test_split # type: ignore
+from sklearn.metrics import ( # type: ignore
     accuracy_score,
     precision_score,
     recall_score,
@@ -148,7 +148,7 @@ def evaluate_model(input_path, models_path, reports_path, figures_path):
 #     evaluate_model(input_path, models_path, reports_path, figures_path)
 
 if __name__ == "__main__":
-    from dotenv import load_dotenv
+    from dotenv import load_dotenv # type: ignore
     load_dotenv()
 
     base_path = os.getenv("PROJECT_BASE_PATH", ".")

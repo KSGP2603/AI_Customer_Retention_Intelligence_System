@@ -1,7 +1,7 @@
 import os
-import joblib
+import joblib # type: ignore
 import numpy as np
-import pandas as pd
+import pandas as pd # type: ignore
 
 
 def detect_target_column(df):
@@ -173,7 +173,7 @@ def generate_insights(input_path, models_path, reports_path, tableau_path, power
 #     )
 
 if __name__ == "__main__":
-    from dotenv import load_dotenv
+    from dotenv import load_dotenv # type: ignore
     load_dotenv()
 
     base_path = os.getenv("PROJECT_BASE_PATH", ".")
